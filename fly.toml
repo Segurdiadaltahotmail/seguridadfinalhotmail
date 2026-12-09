@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for seguridadfinalhotmail on 2026-12-04T18:29:57Z
+# fly.toml app configuration file generated for seguridadfinalhotmail-mscf-q on 2026-12-09T14:38:04Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'seguridadfinalhotmail'
-primary_region = 'iad'
+app = 'seguridadfinalhotmail-mscf-q'
+primary_region = 'gru'
 
 [build]
 [http_service]
